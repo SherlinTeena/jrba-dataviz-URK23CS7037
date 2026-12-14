@@ -1,8 +1,9 @@
-@'
+
 # JRBA Data Visualization Developer
 
 ## Project Details
 
+- Register Number: URK23CS7037
 - Repository: https://github.com/SherlinTeena/jrba-dataviz-URK23CS7037
 
 ## Live Dashboard
@@ -28,4 +29,3 @@ Run all commands from the main project folder.
 - Matplotlib
 - Plotly
 - Git and GitHub
-'@ | Set-Content README.md
