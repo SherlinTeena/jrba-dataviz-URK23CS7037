@@ -56,7 +56,7 @@ def nice_ceiling(x):
     exp = math.floor(math.log10(x))
     f = x / 10 ** exp
     for step in (1, 2, 2.5, 5, 10):
-        if f < step:
+        if f <= step:
             return step * 10 ** exp
 
 
