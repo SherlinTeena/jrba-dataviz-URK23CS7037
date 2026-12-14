@@ -61,11 +61,12 @@ def nice_ceiling(x):
 
 
 def pct_share(values):
-    """Each value as a percentage of the total, rounded to 1 decimal:
-    [1, 1, 2] -> [25.0, 25.0, 50.0]. Raises ValueError if the total is 0."""
-    total = max(values)
+    """Calculate each value as a percentage of the total."""
+    total = sum(values)
+
     if total == 0:
         raise ValueError("total is 0")
+
     return [round(v / total * 100, 1) for v in values]
 
 
